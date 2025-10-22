@@ -1,0 +1,56 @@
+*{
+    margin: auto;
+    padding-top: 10px;
+}
+body{
+    background-color: rgb(31, 44, 46);
+    font-size: 16px;
+}
+
+  
+
+/* Estilos para pantallas de escritorio (más anchas) */
+@media (min-width: 768px) {
+  body {
+    font-size: 18px;
+  }
+  /* Aquí puedes cambiar la estructura, por ejemplo, poner un sidebar al lado */
+}
+
+
+@media (max-width:768px){
+  .main .center .searh{
+    width: 500px;
+  }
+}
+
+@media (max-width:583px){
+  .main .center span{
+    left: 44%;
+    top:-52px;
+  }
+}
+
+@media (max-width: 580px) {
+  .main .center .search {
+    width: 100%;
+  }
+  .main .center .links{
+    display: none;
+  }
+  .main .top .fa {
+    cursor: pointer;
+    visibility: visible;
+  }
+}
+.pie{
+    position: relative;
+    top: 20px;
+    bottom: 10px;
+    height: 70px;
+    width: auto;
+   color: rgb(195, 198, 204); /* Color del texto para que sea visible */
+  text-align: center; /* Centra el texto dentro del div */
+  padding: 10px; /* Espacio alrededor del texto */
+  font-size: 30px;
+}
